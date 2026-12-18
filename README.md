@@ -23,7 +23,7 @@ Zip `manifest.json`, `content.js` and `content.css` with `manifest.json` at the 
 zip mini-highlighter.zip manifest.json content.js content.css
 ```
 
-In Ladybird, open the Ladybird menu, choose Extensions, then "Install from file…" and select the zip. It is a Manifest V2 content-script extension.
+In Ladybird, first open `about:settings#advanced` and turn on "Allow unsigned extensions". Then open the Ladybird menu, choose Extensions, then "Install from file…" and select the zip. It is a Manifest V2 content-script extension.
 
 ## License
 
